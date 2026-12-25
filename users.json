@@ -1,0 +1,16 @@
+{
+  "admin": {
+    "password": "81b694bc572f4ffd1321585b58b51a96a4b15611c132b3bd14daece5256a9ebf",
+    "is_admin": true,
+    "credits": 999999,
+    "guilds": [],
+    "created": 1798183525.7212636
+  },
+  "swponm2": {
+    "password": "4817b4c7491c3209f91522685cccdca3dd5183365cf6ddef60478618c89bb06e",
+    "is_admin": false,
+    "credits": 20,
+    "guilds": [],
+    "created": 1798183595.7822516
+  }
+}
